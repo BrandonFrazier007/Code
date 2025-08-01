@@ -1,0 +1,26 @@
+{
+  "tools": {
+    "enabled": [
+      "Task",
+      "Bash",
+      "Glob",
+      "Grep",
+      "LS",
+      "Read",
+      "Edit",
+      "MultiEdit",
+      "Write", 
+      "TodoWrite",
+      "WebFetch",
+      "WebSearch"
+    ]
+  },
+  "hooks": {
+    "user-prompt-submit": null,
+    "tool-call-start": null,
+    "tool-call-end": null
+  },
+  "memory": {
+    "enabled": true
+  }
+}
